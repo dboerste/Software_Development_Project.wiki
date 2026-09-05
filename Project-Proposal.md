@@ -1,14 +1,14 @@
-##Overview
+###Overview
 
 Our team plans to develop a web-based travel application that helps users discover events and activities taking place at their travel destination. The goal of the application is to make it easier for travelers to find things to do without having to search through multiple websites. Users will enter a location they are traveling to, along with information such as the dates of their trip. The application will use the Ticketmaster API to find events occurring near that location during the specified time period. Results will display useful information about each event, such as the event name, date, time, location, and other available details.
 
 The primary user base will be people traveling to an unfamiliar city or area who want to discover activities happening while they are there. This could include people traveling for vacations, weekend trips, business trips, or other purposes. By focusing on a user's destination and travel dates, the application will provide a convenient way to discover relevant events during a trip.
 
-##Requirements
+###Requirements
 
 For this project, we plan on using HTML and CSS to develop the front end and UI. The backend is going to be created with Python and Flask. For our event listings, we plan on using the Ticketmaster developer API. We believe that these are the best languages to use because of the versatility and flexibility of every language. Each member will have a developer environment to design and test their code without affecting the production code. 
 
-## Project Feasibility
+###Project Feasibility
 
 Our team believes that the proposed application is feasible to develop within the course deadlines. The project's main functionality can be separated into several components, including the user interface, Python backend, and Ticketmaster API integration. This will allow work to be divided among the three team members while still allowing the team to collaborate on integration and testing.
 
