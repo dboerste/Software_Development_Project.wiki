@@ -8,3 +8,7 @@ Figure 1:
 
 
 Figure 2:
+
+<img width="1366" height="768" alt="Travelog" src="https://github.com/user-attachments/assets/2e9e1ebd-9f95-411b-b574-2bff1d08a23e" />
+
+Figure 3:
